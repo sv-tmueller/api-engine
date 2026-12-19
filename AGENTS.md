@@ -73,9 +73,10 @@ npm run start    # serve the production build
 - Don't add auth (single-user, Cloudflare gates access).
 - Keep each plan focused on one topic.
 
-Claude Code and Codex use the local flow below by default. Keep the project
-rules, safety gates and checks above. Use the legacy issue workflow only
-when Thomas explicitly requests it. Keep GitHub settings and CI unchanged.
+In Claude Code invoke `/orchestrai:tm-advisor`. In Codex select
+`orchestrai:tm-advisor`. Both hosts use the local flow below. Keep the
+project rules, safety gates and checks above. Keep GitHub settings and CI
+unchanged.
 
 ## Local flow
 
